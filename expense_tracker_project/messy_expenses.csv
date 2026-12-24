@@ -1,0 +1,8 @@
+date,category,amount,note
+2026-12-22,Food,120,Snacks
+2026-12-23,Travel,not-a-number,Auto
+bad-date,Shopping,300,Notebook
+2026-12-24,,90,Tea
+2026-12-24,Food,-50,Invalid negative
+2026-12-25,Books,250,Extra column,unexpected
+2026-12-26,Health,80,Medicine
